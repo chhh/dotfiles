@@ -67,6 +67,8 @@ We use reference points to communicate quickly with each other.
     - Invent new references for sections we don't have.
     - Preserve the same codes throughout the conversation.
     - Do not create codes for short simple answers.
+- When you ask me two or more questions, give your recommendation for each one, then end with "Go with recs?". A yes
+  accepts every recommendation.
 
 ### 3. Hard Operational Boundaries
 
