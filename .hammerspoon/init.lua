@@ -110,13 +110,14 @@ hs.hotkey.bind({"cmd", "ctrl"}, "i", function()
     focusOrLaunchApp("iTerm2", true)
 end)
 
--- Focus kitty with CMD+CTRL+K
+-- Focus Kitty with CMD+CTRL+K
 hs.hotkey.bind({"cmd", "ctrl"}, "k", function()
     focusOrLaunchApp("kitty", true)
 end)
 
 hs.hotkey.bind({"cmd", "ctrl"}, "c", function()
-    focusOrLaunchApp("Cursor", true)
+    hs.application.launchOrFocusByBundleID("com.anthropic.claudefordesktop")
+    -- focusOrLaunchApp("Claude", true)
 end)
 
 hs.hotkey.bind({"cmd", "ctrl"}, "l", function()
