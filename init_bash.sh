@@ -35,3 +35,7 @@ link .config/herdr/config.toml
 
 # yolo/tame in .aliases expect $HOME/sys-prompt.md
 link ai/sys-prompt.md sys-prompt.md
+
+# Spoons/ stays local to ~/.hammerspoon
+mkdir -p "$HOME/.hammerspoon"
+link .hammerspoon/init.lua .hammerspoon/init.lua
