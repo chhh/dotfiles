@@ -589,7 +589,7 @@ git7zbr() {
 
 # ==============================================================================
 # 8. NAS (Synology git host)
-#    Host 192.168.1.191, SSH port 12022, user dima, repos under /volume1/git
+#    Host 192.168.1.190, SSH port 12022, user dima, repos under /volume1/git
 # ==============================================================================
 
 # nas-create-repo -- create a bare git repo on the NAS
@@ -598,7 +598,7 @@ git7zbr() {
 #          /volume1/git/REPO_NAME. Stops with status 1 on an empty name.
 nas-create-repo() {
     USERNAME=dima
-    HOSTS="192.168.1.191"
+    HOSTS="192.168.1.190"
     PORT=12022
 
     REPO=$1
@@ -617,11 +617,11 @@ nas-create-repo() {
 
 # git-add-nas -- add the NAS as remote "nas" for a repo directory name
 #   Usage: git-add-nas DIR_NAME
-#   Notes: Builds `git remote add nas ssh://dima@192.168.1.191:12022/volume1/git/DIR_NAME`
+#   Notes: Builds `git remote add nas ssh://dima@192.168.1.190:12022/volume1/git/DIR_NAME`
 #          and runs it through ask-and-run, so you confirm first.
 git-add-nas() {
     dir=$1
-    cmd="git remote add nas ssh://dima@192.168.1.191:12022/volume1/git/${dir}"
+    cmd="git remote add nas ssh://dima@192.168.1.190:12022/volume1/git/${dir}"
     echo "Cmd: ${cmd}"
     ask-and-run "${cmd}"
     #$(ask-and-stop) && return 0
